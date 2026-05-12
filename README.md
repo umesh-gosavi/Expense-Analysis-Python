@@ -1,3 +1,5 @@
+<img width="800" height="600" alt="category_chart" src="https://github.com/user-attachments/assets/b91f7e66-5bed-4302-905a-876415b08165" />
+<img width="800" height="600" alt="monthly_chart" src="https://github.com/user-attachments/assets/c298a977-b918-4e7c-abed-3be37d89ef7c" />
 📊 Expense Analysis System
 
 ### About
